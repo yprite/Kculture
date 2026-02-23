@@ -1,0 +1,23 @@
+{
+  "name": "kculture-kdrama-actor",
+  "version": "1.0.0",
+  "description": "Korean drama box office, ratings, and streaming trends",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "node dist/main.js",
+    "build": "tsc",
+    "dev": "ts-node src/main.ts"
+  },
+  "dependencies": {
+    "apify": "^3.2.0",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0",
+    "node-cache": "^5.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/cheerio": "^0.22.35",
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.2"
+  }
+}

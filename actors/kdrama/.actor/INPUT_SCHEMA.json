@@ -1,0 +1,42 @@
+{
+  "title": "Korea Drama Intelligence",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "action": {
+      "title": "Action",
+      "type": "string",
+      "description": "What data to fetch",
+      "enum": ["boxoffice", "ratings", "streaming"],
+      "enumTitles": [
+        "Box Office Rankings",
+        "Drama Ratings",
+        "Streaming Trends"
+      ],
+      "default": "boxoffice"
+    },
+    "period": {
+      "title": "Period (for box office)",
+      "type": "string",
+      "description": "daily or weekly",
+      "enum": ["daily", "weekly"],
+      "default": "daily"
+    },
+    "platform": {
+      "title": "Platform (for streaming)",
+      "type": "string",
+      "description": "netflix or wavve",
+      "enum": ["netflix", "wavve"],
+      "default": "netflix"
+    },
+    "limit": {
+      "title": "Number of results",
+      "type": "integer",
+      "description": "How many results to return",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10
+    }
+  },
+  "required": ["action"]
+}

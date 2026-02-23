@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "korea-drama-intelligence",
+  "title": "Korea Drama & Movie Intelligence API",
+  "description": "Real-time Korean drama ratings, box office rankings, and Netflix Korea streaming trends. Perfect for K-drama fans, researchers, and entertainment apps.",
+  "version": "1.0.0",
+  "input": "./INPUT_SCHEMA.json",
+  "dockerfile": "./Dockerfile",
+  "categories": ["ENTERTAINMENT", "DATA_EXTRACTION"],
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 60,
+    "memoryMbytes": 256
+  }
+}
